@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kidsseethestates.com/sitemap.xml
